@@ -1,20 +1,20 @@
 {
-  "name": "boilerpy3",
-  "package": "boilerpy3",
-  "version": "1.0.0",
-  "title": "مكتبة boilerpy3 — مكتبة boilerpy3 للغة APL للغة APL",
-  "description": "مكتبة boilerpy3 للغة APL. كلمات عربية للغة APL تلف حزمة boilerpy3.",
-  "entry": "boilerpy3_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "boilerpy3"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "boilerpy3"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-boilerpy3"
+ "name": "boilerpy3",
+ "package": "boilerpy3",
+ "version": "1.0.0",
+ "title": "مكتبة boilerpy3 للغة APL",
+ "description": "مكتبة boilerpy3 للغة APL. كلمات عربية للغة APL تلف حزمة boilerpy3.",
+ "entry": "boilerpy3_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "boilerpy3"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "boilerpy3"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-boilerpy3"
 }
