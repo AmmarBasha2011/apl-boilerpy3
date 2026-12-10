@@ -3,7 +3,7 @@
  "package": "boilerpy3",
  "version": "1.0.0",
  "title": "مكتبة boilerpy3 للغة APL",
- "description": "مكتبة boilerpy3 للغة APL. كلمات عربية للغة APL تلف حزمة boilerpy3.",
+ "description": "استخراج النص من صفحات HTML وحذف الزوائد بأسماء عربية: معالجة الوسوم ونصوص الروابط.",
  "entry": "boilerpy3_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
